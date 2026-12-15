@@ -67,6 +67,20 @@ copilot plugin install unity@unity-agent-plugin
 The plugin commands work without a Copilot plan, but using the skills needs one.
 For Visual Studio, see [Manual install](#manual-install).
 
+**Hermes Agent**
+
+Hermes loads this repo as a native plugin (`plugin.yaml` + `__init__.py`): the
+`using-unity` index skill is registered as `unity:using-unity`, and the
+session-start nudge is added as a system prompt section.
+
+```bash
+hermes plugins install DrGekoz/Unity-Hermes-Plugin
+hermes plugins enable unity
+```
+
+Or clone the repo, junction `%LOCALAPPDATA%\hermes\plugins\unity` at the clone and
+run `hermes plugins enable unity`.
+
 ### Verify it worked
 
 Each agent surfaces an installed plugin differently.
@@ -100,6 +114,9 @@ Installed plugins:
 ```
 
 `copilot skill list` lists `using-unity` under "Plugin skills".
+
+**Hermes Agent** — `hermes plugins show unity` reports `Status: enabled`, and in a new
+session `skill_view("unity:using-unity")` loads the index.
 
 ### Manual install
 

@@ -9,3 +9,6 @@ installs one skill, `using-unity`, which lists them all; the agent reads only th
 
 Install steps and usage are in the
 [full README](https://github.com/Unity-Technologies/unity-agent-plugin#readme).
+
+Hermes Agent installs the plugin directly: `hermes plugins install DrGekoz/Unity-Hermes-Plugin`, then
+`hermes plugins enable unity`.

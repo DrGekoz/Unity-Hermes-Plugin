@@ -1,0 +1,10 @@
+name: unity
+version: 0.1.10-beta
+description: "Unity's official game development plugin for Hermes Agent. Registers the using-unity index skill (35 Unity skills covering gameplay, UI, 2D, physics, audio, URP rendering, Shader Graph, multiplayer, live services, monetization, builds and performance) and adds the session-start nudge that points the agent at using-unity first."
+author: "Unity Technologies (Hermes port)"
+homepage: https://unity.com
+license: LicenseRef-Unity-Companion-License
+tags:
+  - unity
+  - gamedev
+  - game-development

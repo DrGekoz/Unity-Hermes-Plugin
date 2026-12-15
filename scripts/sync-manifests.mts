@@ -150,6 +150,8 @@ const nudgeFiles: { file: string; content: string }[] = [
     content: `---\ndescription: Unity skills\nalwaysApply: true\n---\n${meta.nudge}\n`,
   },
   { file: 'rules/AGENTS.md', content: `${meta.nudge}\n` },
+  // Hermes reads this in __init__.py (register_system_prompt_section).
+  { file: 'nudge.txt', content: `${meta.nudge}\n` },
 ];
 
 // The hook command runs in sh, Git Bash or PowerShell, whichever the client picks on the
